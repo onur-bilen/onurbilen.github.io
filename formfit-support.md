@@ -2,8 +2,6 @@
 
 Thanks for using FormLog.
 
-*Türkçe metin aşağıdadır.*
-
 ## Contact
 
 For help, feedback, privacy requests or subscription questions, email **[onurbilen@gmail.com](mailto:onurbilen@gmail.com)**.
@@ -32,41 +30,6 @@ We usually reply within a few business days.
 
 - [Privacy Policy](privacy-policy.html)
 - [Legal](formfit-legal.html)
-
----
-
-# FormLog Destek
-
-FormLog'u kullandığın için teşekkürler.
-
-## İletişim
-
-Yardım, geri bildirim, gizlilik talepleri veya abonelik soruları için **[onurbilen@gmail.com](mailto:onurbilen@gmail.com)** adresine yaz.
-
-Lütfen şunları ekle:
-
-- iPhone modelin ve iOS sürümün
-- Ne olduğunun kısa bir açıklaması
-- Yardımcı olacaksa ekran görüntüleri
-
-Genellikle birkaç iş günü içinde yanıt veririz.
-
-## Sık sorulanlar
-
-- **Giriş.** FormLog Apple ile Giriş veya Google ile Giriş kullanır. İkisini Profil → Bağlı hesaplar bölümünden aynı hesaba bağlayabilirsin.
-- **Öğün kaydı.** Arama yapmak, barkod okutmak veya yazmak için bir öğünün yanındaki +'ya dokun. Ne yediğini söylemek için mikrofona dokun; besinler kaydedilmeden önce onaylarsın.
-- **Ses.** Sesle kayıt için mikrofon ve konuşma tanıma izinleri gerekir.
-- **Maya.** Maya'ya ne yiyeceğini, protein hedefini nasıl tamamlayacağını veya bugün ne kaldığını sorabilirsin. Ücretsiz hesaplarda yanıt sayısı sınırlıdır; Pro'da sınırsızdır.
-- **Apple Health.** Sağlık uygulamasında FormLog’un kilo, adım, aktif enerji ve antrenmanları okumasına izin ver (profil fotoğrafına dokun → Uygulamalar → FormLog). Sonra Beslenme ekranındaki Health düğmesine dokunarak senkronize et.
-- **Hedefler yanlış görünüyor.** Profil → Ölçüleri düzenle bölümünde kilo, boy, yaş ve aktiviteni, Plan sekmesinde de hedefini kontrol et. Hedefler hemen güncellenir.
-- **Hatırlatmalar.** Profil → Tercihler bölümünde Kayıt için hatırlat'ı aç ve bildirimlere izin ver. Hatırlatmalar iPhone'da planlanır.
-- **FormLog Pro.** Fiyat ve dönem ödeme öncesinde Apple tarafından gösterilir. Satın alımını Profil → Satın alımları geri yükle bölümünden geri yükleyebilirsin. iPhone Ayarlar → Apple Kimliği → Abonelikler bölümünden iptal edebilirsin. İptal bir sonraki yenilemeyi durdurur, hesabını silmez.
-- **Hesap silme.** Profil → Hesap → Hesabı sil; profilini, planını ve kayıtlarını kalıcı olarak siler. Onaylamak için tekrar giriş yapman istenir.
-
-## Politikalar
-
-- [Gizlilik Politikası](privacy-policy.html)
-- [Yasal Koşullar](formfit-legal.html)
 
 ---
 

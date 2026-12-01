@@ -4,8 +4,6 @@
 
 This policy describes how FormLog, published by Onur Bilen, handles information. FormLog is an iPhone nutrition and body-tracking app with an AI coach called Maya.
 
-*Türkçe metin aşağıdadır.*
-
 ## Account
 
 You sign in with Apple or Google. Firebase Authentication stores the account that signs you in, including the name and email address Apple or Google provides.
@@ -66,73 +64,7 @@ Apple's and Google's processing of sign-in, speech, Health and payments is cover
 
 ---
 
-# FormLog Gizlilik Politikası
-
-**Son güncelleme:** 1 Aralık 2026
-
-Bu politika, Onur Bilen tarafından yayınlanan FormLog uygulamasının bilgileri nasıl işlediğini açıklar. FormLog, Maya adında bir yapay zekâ koçu olan iPhone beslenme ve vücut takip uygulamasıdır.
-
-## Hesap
-
-Apple veya Google ile giriş yaparsın. Firebase Authentication, Apple veya Google'ın sağladığı ad ve e-posta adresi dahil giriş hesabını saklar.
-
-## Profil, plan ve kayıtlar
-
-Günlük hedeflerini hesaplamak için girdiklerin hesabın altında Google Cloud Firestore'da saklanır: yaş, biyolojik cinsiyet, boy, kilo, isteğe bağlı bel/göğüs/kalça ölçüleri, aktivite düzeyi, haftalık spor, hedefin ve süresi, öğün kayıtları, diyet listen, haftalık check-in'ler (enerji, uyku, isteğe bağlı kilo) ve su takibini açtıysan su kayıtların.
-
-## Apple Health
-
-İzin verirsen FormLog, kalori hedefini güncel tutmak için Apple Health'ten kilo, boy, adım, aktif enerji, vücut yağ oranı ve Apple Watch antrenmanlarını **okur**. FormLog Apple Health'e veri yazmaz. Sağlık verileri yalnızca bu uygulama özellikleri için kullanılır; asla reklam veya pazarlama için kullanılmaz, satılmaz ve bu amaçlarla üçüncü taraflarla paylaşılmaz.
-
-## Maya (yapay zekâ koçu)
-
-Maya'ya bir soru sorduğunda mesajın, son sohbet geçmişi ve yanıt için gereken sayılar (ör. cinsiyet, kilo, günlük hedefler, o gün yediklerin ve kalanlar) yanıt üretmek için Firebase sunucumuz üzerinden Google'ın Gemini API'sine gönderilir. Adın ve e-posta adresin gönderilmez. Yazıyla veya sesle öğün kaydı cihazında işlenir.
-
-## Ses
-
-Sesle kayıt yaparsan iPhone mikrofonu ve Apple'ın konuşma tanıma hizmeti konuşmanı metne çevirir. Apple bu sesi kendi koşullarına göre işleyebilir. FormLog kaydı saklamaz.
-
-## Besin arama
-
-Bir besin aradığında veya barkod okuttuğunda arama metni ya da barkod Open Food Facts'e gönderilir. Kişisel bilgi gönderilmez.
-
-## Bildirimler
-
-Hatırlatmalar cihazda planlanır. Bildirim izni isteğe bağlıdır.
-
-## Satın almalar
-
-FormLog Pro, App Store üzerinden Apple tarafından satılır ve ödemeyi Apple işler. RevenueCat, Pro'nun aktif olup olmadığını anlamak için Firebase kullanıcı kimliğini ve abonelik durumunu alır. Sunucumuz kullanılan ücretsiz Maya yanıtlarının sayısını tutar. FormLog kart numaranı görmez.
-
-## Verilerini silme
-
-Hesabını istediğin zaman uygulamadan silebilirsin: **Profil → Hesap → Hesabı sil**. Bu işlem profilini, planını, tüm kayıtlarını ve kullanım sayaçlarını sunucularımızdan kalıcı olarak siler, Apple ile Giriş bağlantısını iptal eder ve cihazdaki FormLog verilerini temizler. Aktif bir aboneliği iPhone Ayarlar → Apple Kimliği → Abonelikler bölümünden ayrıca iptal etmelisin.
-
-## Yapmadıklarımız
-
-FormLog kişisel bilgi satmaz, reklam göstermez, seni uygulamalar ve web siteleri arasında izlemez ve kayıtlarını ya da sohbetlerini bir modeli eğitmek için kullanmaz.
-
-## Hakların
-
-Bulunduğun yere göre (ör. KVKK veya GDPR) verilerine erişmeyi, düzeltilmesini, bir kopyasını almayı veya silinmesini isteyebilir, işlenmesine itiraz edebilirsin. Bunun için bize e-posta gönder. Hizmet sağlayıcılarımız (Google, RevenueCat, Apple) verileri ABD dahil yurt dışında işleyebilir.
-
-## Çocuklar
-
-FormLog 13 yaş altındaki çocuklara yönelik değildir. 18 yaşından küçüksen bir ebeveyn veya vasinin bilgisiyle kullan.
-
-## Tıbbi uyarı
-
-FormLog ve Maya genel beslenme rehberliği sunar; tıbbi tavsiye, teşhis veya tedavi yerine geçmez.
-
-## İletişim
-
-Gizlilik soruları ve talepler: [onurbilen@gmail.com](mailto:onurbilen@gmail.com).
-
-Giriş, konuşma tanıma, Health ve ödeme işlemleri Apple'ın ve Google'ın kendi politikalarına tabidir.
-
----
-
-- [Legal / Yasal Koşullar](formfit-legal.html)
-- [Support / Destek](formfit-support.html)
+- [Legal](formfit-legal.html)
+- [Support](formfit-support.html)
 
 © 2026 Onur Bilen

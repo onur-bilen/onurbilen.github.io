@@ -2,8 +2,6 @@
 
 **Last updated:** December 1, 2026
 
-*Türkçe metin aşağıdadır.*
-
 ## Agreement
 
 FormLog is provided by Onur Bilen. By using FormLog you agree to these terms and to the [Privacy Policy](privacy-policy.html).
@@ -38,49 +36,6 @@ FormLog Pro is an optional auto-renewable subscription sold by Apple. The free v
 You can delete your account in the app under Profile → Account → Delete account. See the [Privacy Policy](privacy-policy.html) for what is deleted.
 
 ## Contact
-
-[onurbilen@gmail.com](mailto:onurbilen@gmail.com)
-
----
-
-# FormLog Yasal Koşullar
-
-**Son güncelleme:** 1 Aralık 2026
-
-## Sözleşme
-
-FormLog, Onur Bilen tarafından sunulur. FormLog'u kullanarak bu koşulları ve [Gizlilik Politikası](privacy-policy.html)'nı kabul etmiş olursun.
-
-App Store'dan indirilen uygulamanın lisansı Apple'ın [Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)'dir. Bu sözleşme Apple'ın şart koştuğu bir konuda bu koşullarla çelişirse Apple'ın sözleşmesi geçerlidir.
-
-## Hizmet
-
-FormLog; öğünleri yazarak, sesle veya barkodla kaydetmeni, günlük kalori ve makro hedeflerini görmeni, bir hedef planını takip etmeni, vücudundaki değişimi izlemeni, isteğe bağlı olarak Apple Health'ten veri okumayı ve yapay zekâ koçu Maya'dan destek almanı sağlar. Özellikler değişebilir. Giriş, senkronizasyon, Maya ve satın almalar için internet bağlantısı gerekir.
-
-## Tıbbi tavsiye değildir
-
-FormLog ve Maya genel beslenme ve fitness rehberliği sunar. Tıbbi cihaz değildir; tıbbi tavsiye, teşhis veya tedavi sağlamaz. Kalori hedefleri ve vücut tahminleri yaklaşıktır. Beslenmende veya aktivitende büyük değişiklikler yapmadan önce, özellikle bir sağlık sorunun varsa, hamile ya da emziriyorsan, yeme bozukluğu geçmişin varsa veya 18 yaşından küçüksen bir doktora ya da diyetisyene danış. Maya'nın yanıtları yapay zekâ ile üretilir ve hatalı olabilir; kendi değerlendirmeni kullan.
-
-## İçeriğin
-
-FormLog'a girdiğin içerik sana aittir ve kaydettiğin bilgilerden sen sorumlusun. FormLog'u yasalara aykırı amaçlarla veya hizmeti bozacak şekilde kullanma.
-
-## FormLog Pro
-
-FormLog Pro, Apple tarafından satılan isteğe bağlı, otomatik yenilenen bir aboneliktir. Ücretsiz sürüm besin günlüğünü, günlük hedefleri, görevleri, oyunu ve sınırlı sayıda Maya yanıtını içerir.
-
-- Fiyat, faturalama dönemi ve Pro'nun içeriği onaylamadan önce App Store satın alma ekranında gösterilir.
-- Ödeme Apple Kimliğinden alınır.
-- Mevcut dönemin bitiminden en az 24 saat önce iptal etmezsen abonelik yenilenir.
-- iPhone Ayarlar → Apple Kimliği → Abonelikler bölümünden iptal edebilirsin. İptal yenilemeyi durdurur; mevcut dönemi iade etmez ve hesabını silmez.
-- Satın alımını FormLog'da Profil → Satın alımları geri yükle bölümünden, aynı Apple Kimliğiyle geri yükleyebilirsin.
-- Varsa ücretsiz denemenin kullanılmayan kısmı, Apple kurallarının öngördüğü durumlarda abonelik satın aldığında geçersiz olur.
-
-## Hesap silme
-
-Hesabını uygulamada Profil → Hesap → Hesabı sil bölümünden silebilirsin. Nelerin silindiği [Gizlilik Politikası](privacy-policy.html)'nda açıklanır.
-
-## İletişim
 
 [onurbilen@gmail.com](mailto:onurbilen@gmail.com)
 
