@@ -129,3 +129,10 @@ FormLog ve Maya genel beslenme rehberliği sunar; tıbbi tavsiye, teşhis veya t
 Gizlilik soruları ve talepler: [onurbilen@gmail.com](mailto:onurbilen@gmail.com).
 
 Giriş, konuşma tanıma, Health ve ödeme işlemleri Apple'ın ve Google'ın kendi politikalarına tabidir.
+
+---
+
+- [Legal / Yasal Koşullar](formfit-legal.html)
+- [Support / Destek](formfit-support.html)
+
+© 2026 Onur Bilen
