@@ -24,9 +24,13 @@ When you ask Maya a question, your message, recent chat history and the numbers 
 
 If you log by voice, the iPhone microphone and Apple's speech recognition convert speech to text. Apple may process that audio under its own terms. FormLog does not store the recording.
 
+## Camera
+
+If you scan a barcode, FormLog uses the iPhone camera only while the scanner is open. Frames are processed on the device to read the barcode number; no photo or video is saved or uploaded.
+
 ## Food search
 
-When you search for a food or scan a barcode, the search text or barcode is sent to Open Food Facts. No personal information is sent.
+When you search for a food or scan a barcode, the search text or barcode number is sent to Open Food Facts. No personal information is sent.
 
 ## Notifications
 
