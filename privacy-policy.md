@@ -1,6 +1,6 @@
 # FormLog Privacy Policy
 
-**Last updated:** December 1, 2026
+**Last updated:** December 2, 2026
 
 This policy describes how FormLog, published by Onur Bilen, handles information. FormLog is an iPhone nutrition and body-tracking app with an AI coach called Maya.
 
@@ -40,13 +40,19 @@ Reminders are scheduled on the device. Notification permission is optional.
 
 FormLog Pro is sold by Apple through the App Store. Apple processes the payment. RevenueCat receives your Firebase user id and the subscription status so the app can tell whether Pro is active. Our server keeps a counter of free Maya replies used. FormLog does not receive your card number.
 
+## Analytics
+
+FormLog uses Firebase Analytics (Google) and Mixpanel to understand how the app is used. Events include opening the app and its tabs, onboarding steps, logging a meal (with its source, such as search, voice, barcode or diet list), scanning a barcode, sending a message to Maya, opening the paywall, completing daily tasks and closing the day. Mixpanel and Firebase also receive automatic session information such as app version, device type and country. Events are tied to your Firebase user id.
+
+FormLog does not send your name, email address, food names, chat text, body measurements or Apple Health data to Mixpanel or Firebase Analytics. You can turn this off at any time in Profile → Preferences → Share usage statistics.
+
 ## Deleting your data
 
 You can delete your account at any time in the app: **Profile → Account → Delete account**. This permanently deletes your profile, plan, all logs and usage counters from our servers, revokes Sign in with Apple, and clears FormLog data on the device. An active subscription must be cancelled separately in iPhone Settings → Apple ID → Subscriptions.
 
 ## What we do not do
 
-FormLog does not sell personal information, does not show ads, does not track you across apps or websites, and does not use your logs or chats to train a model.
+FormLog does not sell personal information, does not show ads, does not track you across apps or websites for advertising, and does not use your logs or chats to train a model.
 
 ## Your rights
 
